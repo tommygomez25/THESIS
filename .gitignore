@@ -1,0 +1,11 @@
+collab/dataset/
+ddi/dataset/
+collab/embedding.pt
+ddi/embedding.pt
+*__pycache__/
+*.json
+*.pkl
+*.pt
+exp/online/dataset/
+exp/online/experiments/
+inductive/online/dataset/
